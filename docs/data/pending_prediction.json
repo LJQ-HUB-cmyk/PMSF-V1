@@ -2,7 +2,7 @@
   "system": "ZHIHUI-DLT",
   "version": "1.0",
   "target_issue": "26138",
-  "generate_time": "2026-12-01 12:04:19",
+  "generate_time": "2026-12-02 19:47:40",
   "current_state": {
     "state": "C",
     "state_name": "拓展回补态",
@@ -26,10 +26,10 @@
       ],
       "front_str": "01 09 10 24 32",
       "back": [
-        5,
-        8
+        1,
+        4
       ],
-      "back_str": "05 08",
+      "back_str": "01 04",
       "fitness": -5.000519623739967,
       "probability_score": -16.982645660110666,
       "structure": {
@@ -61,10 +61,10 @@
       ],
       "front_str": "01 09 10 26 32",
       "back": [
-        2,
+        8,
         11
       ],
-      "back_str": "02 11",
+      "back_str": "08 11",
       "fitness": -4.9985588235261496,
       "probability_score": -17.016309890474794,
       "structure": {
@@ -139,8 +139,8 @@
           32
         ],
         "back": [
-          5,
-          8
+          1,
+          4
         ],
         "risks": []
       },
@@ -154,7 +154,7 @@
           32
         ],
         "back": [
-          2,
+          8,
           11
         ],
         "risks": []
