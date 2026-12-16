@@ -2,7 +2,7 @@
   "system": "ZHIHUI-DLT",
   "version": "1.0",
   "target_issue": "26144",
-  "generate_time": "2026-12-15 18:58:12",
+  "generate_time": "2026-12-16 14:33:36",
   "current_state": {
     "state": "B",
     "state_name": "终止冷态",
@@ -26,10 +26,10 @@
       ],
       "front_str": "02 13 22 29 34",
       "back": [
-        1,
+        5,
         8
       ],
-      "back_str": "01 08",
+      "back_str": "05 08",
       "fitness": -4.7585808741208755,
       "probability_score": -17.080845676723886,
       "structure": {
@@ -61,10 +61,10 @@
       ],
       "front_str": "02 13 22 29 34",
       "back": [
-        9,
-        11
+        10,
+        12
       ],
-      "back_str": "09 11",
+      "back_str": "10 12",
       "fitness": -4.7488251067832845,
       "probability_score": -17.080845676723886,
       "structure": {
@@ -139,7 +139,7 @@
           34
         ],
         "back": [
-          1,
+          5,
           8
         ],
         "risks": []
@@ -154,8 +154,8 @@
           34
         ],
         "back": [
-          9,
-          11
+          10,
+          12
         ],
         "risks": []
       }
